@@ -1,1 +1,0 @@
-auth happens via http
